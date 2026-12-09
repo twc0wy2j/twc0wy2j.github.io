@@ -1,0 +1,958 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>番茄天美丶星空 | 天美工作室星空计划与番茄内容生态官方解读</title>
+<meta name="description" content="番茄天美丶星空是番茄内容生态与天美工作室联合打造的星空计划专题入口，聚焦影像创作、城市夜游、星空观测与创作者扶持，由番茄天美丶星空品牌团队持续运营。">
+<meta name="keywords" content="番茄天美丶星空,番茄天美,星空计划,天美工作室,星空观测,影像创作,创作者扶持">
+<meta name="theme-color" content="#1a1f3c">
+<link rel="canonical" href="https://fanqietianmei-xingkong.example.com/">
+<meta property="og:title" content="番茄天美丶星空 | 星空计划官方专题">
+<meta property="og:description" content="番茄天美丶星空聚焦影像创作、城市夜游与星空观测，连接创作者与品牌的长期内容计划。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "番茄天美丶星空",
+  "alternateName": "番茄天美星空计划",
+  "description": "番茄天美丶星空是由番茄内容生态与天美工作室联合发起的影像与星空文化品牌计划，覆盖创作者扶持、星空观测活动与城市夜游内容。",
+  "url": "https://fanqietianmei-xingkong.example.com/",
+  "foundingDate": "2021-06-18",
+  "slogan": "让每一次仰望都成为作品",
+  "areaServed": "中国大陆",
+  "sameAs": [
+    "https://weibo.com/fanqietianmei",
+    "https://www.douyin.com/user/fanqietianmei"
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#141a2e;
+  --ink-soft:#3a4364;
+  --night:#1a1f3c;
+  --night-2:#232a52;
+  --tomato:#e2562f;
+  --tomato-soft:#f47a52;
+  --star:#f5c451;
+  --star-soft:#ffe6a3;
+  --paper:#f7f8fc;
+  --paper-2:#eef1fa;
+  --line:#d6dbea;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(24,30,60,.10);
+  --shadow-lg:0 18px 48px rgba(24,30,60,.18);
+  --max:1180px;
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--font);
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:clamp(15px,.4vw + 14px,16.5px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--star);outline-offset:3px;border-radius:6px}
+::selection{background:var(--star-soft);color:var(--night)}
+
+.wrap{width:min(100% - 2.4rem,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--star);color:var(--night);padding:.6rem 1rem;z-index:999}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(26,31,60,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+  color:#eef1fa;
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:66px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;letter-spacing:.5px;white-space:nowrap}
+.logo-mark{
+  width:34px;height:34px;border-radius:11px;flex:none;
+  background:radial-gradient(circle at 32% 28%,var(--star) 0 18%,transparent 19%),
+             radial-gradient(circle at 70% 62%,var(--tomato-soft) 0 20%,transparent 21%),
+             linear-gradient(140deg,var(--night-2),#0f1430);
+  border:1px solid rgba(245,196,81,.5);
+  position:relative;
+}
+.logo-mark::after{content:"";position:absolute;inset:0;border-radius:11px;background:radial-gradient(circle at 50% 50%,rgba(245,196,81,.25),transparent 70%)}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:#a9b3d6;letter-spacing:2px}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.15rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .7rem;border-radius:9px;font-size:.9rem;color:#c7cfe9;
+  transition:background .25s,color .25s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(245,196,81,.14);color:var(--star-soft)}
+.nav .cta{
+  background:linear-gradient(120deg,var(--tomato),var(--tomato-soft));
+  color:#fff;font-weight:600;padding:.5rem 1rem;margin-left:.4rem;
+  box-shadow:0 6px 18px rgba(226,86,47,.35);
+}
+.nav .cta:hover{color:#fff;filter:brightness(1.06)}
+.menu-btn{display:none;margin-left:auto;width:44px;height:42px;border-radius:10px;border:1px solid rgba(255,255,255,.22);color:#eef1fa;font-size:1.2rem;line-height:1}
+.menu-btn[aria-expanded="true"]{background:rgba(245,196,81,.16)}
+
+/* hero */
+.hero{
+  position:relative;color:#eef1fa;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(245,196,81,.20),transparent 62%),
+    radial-gradient(720px 380px at 8% 110%,rgba(226,86,47,.22),transparent 60%),
+    linear-gradient(165deg,#151a33 0%,#1a1f3c 45%,#242c58 100%);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.55) .9px,transparent 1px),
+                   radial-gradient(rgba(245,196,81,.5) .8px,transparent 1px);
+  background-size:140px 140px,220px 220px;
+  background-position:0 0,60px 80px;
+  opacity:.28;
+}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center;padding:clamp(3rem,7vw,5.4rem) 0 clamp(2.6rem,6vw,4.4rem)}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;letter-spacing:1px;
+  color:var(--star-soft);border:1px solid rgba(245,196,81,.42);border-radius:999px;
+  padding:.32rem .9rem;background:rgba(245,196,81,.08);margin-bottom:1.1rem;
+}
+.hero-tag i{width:7px;height:7px;border-radius:50%;background:var(--star);box-shadow:0 0 0 4px rgba(245,196,81,.18)}
+h1{
+  font-size:clamp(2rem,5vw,3.35rem);
+  line-height:1.22;letter-spacing:1px;font-weight:800;
+  background:linear-gradient(100deg,#fff 20%,var(--star-soft) 72%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{margin-top:1.1rem;color:#c3cbe6;max-width:34em;font-size:clamp(.96rem,1.1vw,1.06rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:transform .25s,box-shadow .25s,background .25s,color .25s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--tomato),var(--tomato-soft));color:#fff;box-shadow:0 10px 26px rgba(226,86,47,.38)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(226,86,47,.5)}
+.btn-ghost{border:1px solid rgba(245,196,81,.55);color:var(--star-soft);background:rgba(245,196,81,.06)}
+.btn-ghost:hover{background:rgba(245,196,81,.16);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem 2.2rem;margin-top:2.3rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.12)}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--star);letter-spacing:.5px}
+.hero-stats span{font-size:.82rem;color:#aab4d6}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:24px;box-shadow:var(--shadow-lg);
+  border:1px solid rgba(255,255,255,.14);
+  aspect-ratio:4/3.1;object-fit:cover;
+}
+.hero-badge{
+  position:absolute;left:-1rem;bottom:-1.1rem;
+  background:rgba(20,26,46,.9);border:1px solid rgba(245,196,81,.4);
+  border-radius:14px;padding:.7rem 1rem;font-size:.8rem;color:var(--star-soft);
+  box-shadow:var(--shadow);backdrop-filter:blur(6px);
+  display:flex;align-items:center;gap:.55rem;
+}
+.hero-badge .dot{width:8px;height:8px;border-radius:50%;background:var(--tomato-soft);animation:pulse 2.4s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.82)}}
+
+/* section base */
+section{badding:0}
+.sec{padding:clamp(3rem,7vw,5rem) 0}
+.sec-head{max-width:46rem;margin-bottom:2.2rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2.5px;font-weight:700;
+  color:var(--tomato);text-transform:uppercase;margin-bottom:.6rem;
+}
+h2{font-size:clamp(1.45rem,3vw,2.15rem);line-height:1.35;letter-spacing:.5px}
+h2 + .sub{margin-top:.7rem;color:var(--ink-soft);font-size:.98rem;max-width:42em}
+h3{font-size:1.12rem;line-height:1.5;letter-spacing:.3px}
+
+/* about */
+.about{background:var(--paper)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.about-txt p + p{margin-top:1rem}
+.about-txt p{color:var(--ink-soft)}
+.about-txt strong{color:var(--ink)}
+.pill-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem}
+.pill{
+  font-size:.8rem;padding:.35rem .85rem;border-radius:999px;
+  background:var(--paper-2);border:1px solid var(--line);color:var(--ink-soft);
+}
+.about-fig{position:relative}
+.about-fig img{border-radius:var(--radius);box-shadow:var(--shadow);object-fit:cover;aspect-ratio:5/4}
+.about-fig figcaption{font-size:.78rem;color:var(--ink-soft);margin-top:.6rem;text-align:right}
+
+/* pillars cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.4rem;box-shadow:0 2px 10px rgba(24,30,60,.04);
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+  position:relative;overflow:hidden;
+}
+.card::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:3px;
+  background:linear-gradient(90deg,var(--tomato),var(--star));
+  transform:scaleX(0);transform-origin:left;transition:transform .35s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c6cde3}
+.card:hover::after,.card:focus-within::after{transform:scaleX(1)}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(140deg,#fff3e0,#ffe9e0);font-size:1.25rem;margin-bottom:.9rem;
+  border:1px solid #f3d9c9;
+}
+.card p{color:var(--ink-soft);font-size:.92rem;margin-top:.5rem}
+
+/* timeline / news */
+.news{background:linear-gradient(180deg,var(--paper-2),var(--paper))}
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.6rem}
+.filter-bar .label{font-size:.82rem;color:var(--ink-soft);letter-spacing:1px;margin-right:.3rem}
+.chip{
+  padding:.4rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.85rem;color:var(--ink-soft);
+  transition:background .25s,color .25s,border-color .25s,transform .2s;
+}
+.chip:hover{border-color:var(--tomato-soft);color:var(--tomato);transform:translateY(-1px)}
+.chip[aria-pressed="true"]{background:var(--night);color:var(--star-soft);border-color:var(--night)}
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s;
+}
+.news-item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.news-item img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.news-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.news-body .meta{font-size:.74rem;letter-spacing:1px;color:var(--tomato);font-weight:700}
+.news-body p{font-size:.9rem;color:var(--ink-soft)}
+.news-item[hidden]{display:none}
+.filter-empty{
+  display:none;padding:1rem 1.2rem;border-radius:12px;background:#fff;
+  border:1px dashed var(--line);color:var(--ink-soft);font-size:.9rem;
+}
+.filter-empty.show{display:block}
+
+/* events / observe */
+.observe{background:var(--night);color:#e8ecf9;position:relative;overflow:hidden}
+.observe::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(600px 300px at 88% 8%,rgba(245,196,81,.16),transparent 60%),
+             radial-gradient(500px 260px at 4% 92%,rgba(226,86,47,.18),transparent 62%);
+  pointer-events:none;
+}
+.observe .eyebrow{color:var(--star)}
+.observe h2{color:#fff}
+.observe .sub{color:#b6c0e0}
+.observe-grid{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.event{
+  background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.13);
+  border-radius:var(--radius);padding:1.4rem;transition:background .3s,transform .3s,border-color .3s;
+}
+.event:hover{background:rgba(245,196,81,.09);transform:translateY(-4px);border-color:rgba(245,196,81,.4)}
+.event time{font-size:.76rem;letter-spacing:1.5px;color:var(--star);font-weight:700}
+.event h3{margin:.5rem 0 .45rem;color:#fff}
+.event p{font-size:.9rem;color:#b6c0e0}
+.event .spot{margin-top:.8rem;font-size:.78rem;color:#8f9ac0;display:flex;justify-content:space-between;gap:.5rem}
+
+/* works gallery */
+.works{background:var(--paper)}
+.works-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.work{
+  position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);
+  background:#fff;transition:transform .3s,box-shadow .3s;
+}
+.work:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.work img{aspect-ratio:1/1;object-fit:cover;width:100%;transition:transform .5s}
+.work:hover img{transform:scale(1.05)}
+.work figcaption{
+  padding:.7rem .85rem;font-size:.82rem;color:var(--ink-soft);
+  display:flex;justify-content:space-between;gap:.4rem;align-items:center;
+}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.28rem;font-size:.78rem;
+  color:var(--tomato);border:1px solid #f2c9bb;background:#fff8f5;
+  border-radius:999px;padding:.16rem .55rem;transition:background .25s,transform .15s,color .25s;
+}
+.like-btn:hover{background:#ffece4}
+.like-btn:active{transform:scale(.94)}
+.like-btn.liked{background:var(--tomato);color:#fff;border-color:var(--tomato)}
+.like-btn.liked .heart{color:#fff}
+.heart{font-size:.72rem}
+
+/* faq */
+.faq{background:var(--paper-2)}
+.faq-list{display:grid;gap:.75rem;max-width:52rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-item summary{
+  list-style:none;cursor:pointer;padding:1rem 1.2rem;font-weight:600;font-size:.98rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  transition:background .25s;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary:hover{background:#fbfcff}
+.faq-item summary::after{content:"+";font-size:1.25rem;color:var(--tomato);flex:none;transition:transform .3s}
+.faq-item[open] summary{color:var(--tomato)}
+.faq-item[open] summary::after{transform:rotate(45deg)}
+.faq-item .ans{padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.92rem}
+
+/* actions / cta */
+.cta-band{
+  background:linear-gradient(120deg,#1a1f3c,#2b2450 55%,#3a2340);
+  color:#fff;border-radius:26px;padding:clamp(1.8rem,4vw,2.8rem);
+  margin-block:clamp(2rem,5vw,3.2rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+  position:relative;overflow:hidden;box-shadow:var(--shadow-lg);
+}
+.cta-band::before{
+  content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;
+  background:radial-gradient(circle,rgba(245,196,81,.35),transparent 70%);
+}
+.cta-band h2{color:#fff;position:relative}
+.cta-band p{color:#c7cfe9;margin-top:.5rem;font-size:.95rem;position:relative}
+.cta-tools{position:relative;display:flex;flex-wrap:wrap;gap:.7rem;justify-content:flex-end}
+.tool-btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.6rem 1.05rem;border-radius:999px;
+  font-size:.86rem;font-weight:600;border:1px solid rgba(255,255,255,.28);
+  color:#f1f4ff;background:rgba(255,255,255,.06);transition:background .25s,color .25s,transform .2s;
+}
+.tool-btn:hover{background:rgba(245,196,81,.2);color:var(--star-soft);transform:translateY(-2px)}
+.tool-btn.active{background:var(--star);color:var(--night);border-color:var(--star)}
+
+/* footer */
+.site-footer{background:#111529;color:#a9b3d6;padding:clamp(2.4rem,5vw,3.4rem) 0 1.6rem;font-size:.88rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:2rem}
+.foot-brand .logo{margin-bottom:.8rem}
+.foot-brand p{max-width:26em;font-size:.86rem;line-height:1.9}
+.foot-col h4{color:#eef1fa;font-size:.92rem;margin-bottom:.9rem;letter-spacing:1px}
+.foot-col li + li{margin-top:.45rem}
+.foot-col a{transition:color .25s}
+.foot-col a:hover{color:var(--star)}
+.foot-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.6rem}
+.foot-tags span{font-size:.74rem;border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:.15rem .6rem;color:#8f9ac0}
+.copyright{
+  margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.1);
+  display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;justify-content:space-between;font-size:.78rem;color:#7d88ad;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--night);color:var(--star-soft);padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow-lg);z-index:200;
+  border:1px solid rgba(245,196,81,.4);transition:transform .4s cubic-bezier(.2,.9,.3,1.2);max-width:88vw;
+}
+.toast.show{transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;z-index:180;display:none;place-items:center;padding:1.2rem;
+  background:rgba(12,16,32,.62);backdrop-filter:blur(4px);
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:20px;max-width:34rem;width:100%;padding:1.7rem;
+  box-shadow:var(--shadow-lg);position:relative;animation:pop .28s ease;
+  max-height:86vh;overflow:auto;
+}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+.modal-box h3{padding-right:2rem}
+.modal-box p{color:var(--ink-soft);font-size:.92rem;margin-top:.7rem}
+.modal-box .close{position:absolute;right:.9rem;top:.8rem;font-size:1.35rem;color:var(--ink-soft);width:34px;height:34px;border-radius:50%}
+.modal-box .close:hover{background:var(--paper-2)}
+.modal-box form{margin-top:1rem;display:grid;gap:.7rem}
+.modal-box input,.modal-box textarea{
+  width:100%;padding:.7rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.9rem;color:var(--ink);background:var(--paper);
+}
+.modal-box input:focus,.modal-box textarea:focus{outline:2px solid var(--star);border-color:var(--star)}
+.modal-box .submit{
+  background:var(--tomato);color:#fff;font-weight:600;border-radius:10px;padding:.7rem;
+  transition:filter .25s;
+}
+.modal-box .submit:hover{filter:brightness(1.07)}
+
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:90;
+  width:46px;height:46px;border-radius:50%;display:grid;place-items:center;
+  background:var(--night);color:var(--star);border:1px solid rgba(245,196,81,.45);
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(12px);
+  transition:opacity .3s,transform .3s,visibility .3s;font-size:1rem;
+}
+#toTop.show{opacity:1;visibility:visible;transform:none}
+#toTop:hover{background:var(--night-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .cards,.news-grid,.observe-grid{grid-template-columns:repeat(2,1fr)}
+  .works-grid{grid-template-columns:repeat(3,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{max-width:560px}
+  .about-grid{grid-template-columns:1fr;gap:1.8rem}
+  .cta-band{grid-template-columns:1fr}
+  .cta-tools{justify-content:flex-start}
+}
+@media (max-width:768px){
+  .menu-btn{display:grid;place-items:center}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--night);border-bottom:1px solid rgba(255,255,255,.1);
+    padding:.7rem 1.2rem 1.1rem;flex-direction:column;align-items:stretch;
+    box-shadow:var(--shadow-lg);gap:.15rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem;font-size:.95rem}
+  .nav .cta{margin-left:0;text-align:center;margin-top:.4rem}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .cards,.news-grid,.observe-grid,.works-grid{grid-template-columns:1fr 1fr}
+  .hero-stats{gap:1rem 1.6rem}
+  .hero-stats b{font-size:1.3rem}
+  .hero-badge{left:auto;right:.6rem;bottom:-.9rem;font-size:.74rem}
+}
+@media (max-width:560px){
+  .works-grid{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}
+  .sec{padding:2.6rem 0}
+  .cta-band{border-radius:18px}
+  .news-grid,.cards,.observe-grid{grid-template-columns:1fr}
+  .about-fig figcaption{text-align:left}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="番茄天美丶星空 首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      <span>番茄天美丶星空<small>STAR PLAN · 2026</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#about">品牌介绍</a>
+      <a href="#pillars">计划板块</a>
+      <a href="#news">最新动态</a>
+      <a href="#observe">观星日程</a>
+      <a href="#works">作品广场</a>
+      <a href="#faq">常见问题</a>
+      <a class="cta" href="#join">加入计划</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-h1">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag"><i aria-hidden="true"></i>影像 · 夜游 · 星空观测</span>
+        <h1 id="hero-h1">番茄天美丶星空</h1>
+        <p class="lead">番茄天美丶星空把内容创作与星空文化连接在一起：一边是创作者的镜头与故事，一边是城市边缘仍可见的星河。我们以四季为节律，组织夜间影像共创、天文观测与城市夜游路线，让仰望成为可以持续输出的作品。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#join">加入星空计划</a>
+          <a class="btn btn-ghost" href="#observe">查看观测日程 →</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>128+</b><span>合作创作者与观测小组</span></div>
+          <div><b>36 场</b><span>年度夜间共创活动</span></div>
+          <div><b>9 城</b><span>城市夜游与近郊观星点</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=1100&q=80" alt="番茄天美丶星空夜间观星活动现场，银河横跨山谷与观测者剪影" width="1100" height="850" loading="eager">
+        <div class="hero-badge"><span class="dot" aria-hidden="true"></span>冬季星空季 · 报名进行中</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec about" id="about" aria-labelledby="about-h2">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">About the Plan</span>
+        <h2 id="about-h2">关于番茄天美丶星空</h2>
+        <p class="sub">一个围绕“夜晚”展开的长期内容计划，把创作方法、观测知识与城市生活节奏放在同一张星图上。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-txt">
+          <p><strong>番茄天美丶星空</strong>起步于一次城市近郊的联合拍摄。创作者们发现，真正难的不是设备，而是如何在一个晚上同时解决路线、光污染、天气窗口与叙事结构。于是这项计划被固定下来：每个月组织一次夜间共创，每季度发布一次观测与影像手册。</p>
+          <p>我们把参与者分成影像、观测、路线三组。影像组负责星空延时、人像与夜景叙事；观测组维护器材清单与星图笔记；路线组则反复踩点，记录停车、补给、安全与最佳机位。三组共享同一份夜间档案，让<strong>番茄天美丶星空</strong>的每一次活动都能被复用、被验证。</p>
+          <p>截至目前，计划已覆盖九座城市的近郊观星点，产出超过两千张入选作品与一百余篇观测札记。我们希望它既是一个品牌，也是一套可被普通爱好者直接使用的夜间创作方法。</p>
+          <div class="pill-row">
+            <span class="pill">夜间影像共创</span>
+            <span class="pill">近郊观星点档案</span>
+            <span class="pill">星图与器材笔记</span>
+            <span class="pill">创作者扶持</span>
+            <span class="pill">城市夜游路线</span>
+          </div>
+        </div>
+        <figure class="about-fig">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=80" alt="番茄天美丶星空计划中的雪山星空场景，用于夜间影像共创教学示例" width="1000" height="800" loading="lazy">
+          <figcaption>夜间影像共创 · 雪山星空机位示例</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="pillars" aria-labelledby="pillars-h2">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Four Pillars</span>
+        <h2 id="pillars-h2">星空计划的四个板块</h2>
+        <p class="sub">从学习到产出，从个人到小组，四个板块彼此咬合，构成完整的夜间创作闭环。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>星空课堂</h3>
+          <p>每月两场线上课与一场线下实操，内容包括银河方位判断、相机参数、赤道仪入门与后期降噪。课程笔记统一归档，报名后即可长期回看。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>观测小组</h3>
+          <p>按城市划分的观测小组，负责维护本地星图笔记与天气窗口记录。小组每季度提交一份观测报告，优秀报告会进入番茄天美丶星空年度档案。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◇</div>
+          <h3>夜游路线</h3>
+          <p>与本地向导共同踩点的城市夜游路线，标注停车点、补给站、安全提醒与最佳拍摄时间。路线每半年复核一次，避免因施工或灯光变化失效。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">❖</div>
+          <h3>创作者扶持</h3>
+          <p>面向持续产出星空内容的创作者，提供器材借用、活动名额与联合署名机会。扶持以季度为单位评审，看重稳定更新与作品完成度。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✧</div>
+          <h3>年度年鉴</h3>
+          <p>每年冬季汇总入选作品、观测数据与路线变更，形成可下载的电子年鉴。年鉴同时收录创作者手记，是计划最重要的沉淀物之一。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">❂</div>
+          <h3>公益观测</h3>
+          <p>与学校与社区合作开展免费观测夜，提供望远镜与讲解志愿者。活动优先安排在光污染较低的城市公园，兼顾安全与可达性。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec news" id="news" aria-labelledby="news-h2">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Updates</span>
+        <h2 id="news-h2">最新动态与观测资讯</h2>
+        <p class="sub">按类别筛选，查看番茄天美丶星空近期的活动公告、观测笔记与创作者故事。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="动态分类筛选">
+        <span class="label">筛选：</span>
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="event" aria-pressed="false">活动公告</button>
+        <button class="chip" data-filter="note" aria-pressed="false">观测笔记</button>
+        <button class="chip" data-filter="story" aria-pressed="false">创作者故事</button>
+      </div>
+      <div class="news-grid" id="newsGrid">
+        <article class="news-item" data-cat="event">
+          <img src="https://images.unsplash.com/photo-1475274047050-1d0c0975c63e?auto=format&fit=crop&w=800&q=75" alt="冬季银河观测夜活动海报场景，星空下的观测者与三脚架" width="800" height="500" loading="lazy">
+          <div class="news-body">
+            <span class="meta">活动公告 · 12 月</span>
+            <h3>冬季星空季首场观测夜开放报名</h3>
+            <p>12 月 12 日于近郊观星点举行，限额 40 人，包含器材讲解与银河拱桥拍摄实操，报名需提交一份个人拍摄计划。</p>
+          </div>
+        </article>
+        <article class="news-item" data-cat="note">
+          <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=800&q=75" alt="番茄天美丶星空观测笔记配图，深空星野与星轨记录" width="800" height="500" loading="lazy">
+          <div class="news-body">
+            <span class="meta">观测笔记 · 11 月</span>
+            <h3>如何在城市边缘找到可用的暗夜窗口</h3>
+            <p>观测组整理了东南方向三处低光污染机位，附天气窗口与月相判断方法，适合首次尝试星空延时的新手。</p>
+          </div>
+        </article>
+        <article class="news-item" data-cat="story">
+          <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=75" alt="创作者故事配图，星空下的拍摄者与相机屏幕微光" width="800" height="500" loading="lazy">
+          <div class="news-body">
+            <span class="meta">创作者故事 · 11 月</span>
+            <h3>从手机随手拍到年度入选作品的两年</h3>
+            <p>创作者“北纬三十三”记录了从设备焦虑到方法稳定的过程，分享了自己如何用固定机位完成四季银河对比。</p>
+          </div>
+        </article>
+        <article class="news-item" data-cat="event">
+          <img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=800&q=75" alt="城市夜游路线活动场景，夜色中的天幕与城市灯光" width="800" height="500" loading="lazy">
+          <div class="news-body">
+            <span class="meta">活动公告 · 11 月</span>
+            <h3>城市夜游路线第三期完成复核</h3>
+            <p>新增两处补给点与一条备用返程路线，同步更新了停车说明与夜间安全提醒，路线档案已向计划成员开放。</p>
+          </div>
+        </article>
+        <article class="news-item" data-cat="note">
+          <img src="https://images.unsplash.com/photo-1464802686167-b939a6910659?auto=format&fit=crop&w=800&q=75" alt="观测笔记配图，星云与银河细节用于后期降噪示例" width="800" height="500" loading="lazy">
+          <div class="news-body">
+            <span class="meta">观测笔记 · 10 月</span>
+            <h3>秋季银河后期的三个常见误区</h3>
+            <p>过度提亮、忽略色温统一、降噪强度过高，是新手最常见的三个问题。笔记给出了可复现的参数区间与对比样张。</p>
+          </div>
+        </article>
+        <article class="news-item" data-cat="story">
+          <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=75" alt="创作者故事配图，观测小组在山脊架设望远镜的夜间场景" width="800" height="500" loading="lazy">
+          <div class="news-body">
+            <span class="meta">创作者故事 · 10 月</span>
+            <h3>一支观测小组的三年器材清单</h3>
+            <p>从入门双筒到赤道仪，小组把每次升级的理由写进档案，也把踩过的坑留给后来者，成为计划内被引用最多的笔记。</p>
+          </div>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty" role="status">该分类下暂无内容，试试其他类别。</p>
+    </div>
+  </section>
+
+  <section class="sec observe" id="observe" aria-labelledby="observe-h2">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Observation Calendar</span>
+        <h2 id="observe-h2">观星日程与夜间共创</h2>
+        <p class="sub">每场活动都标明集合地、强度与名额，报名前请确认天气窗口与个人装备。</p>
+      </div>
+      <div class="observe-grid">
+        <article class="event">
+          <time datetime="2026-12-12">2026 · 12 · 12</time>
+          <h3>冬季银河拱桥实拍</h3>
+          <p>面向有基础的新手，讲解拱桥构图与前景补光，现场提供两台赤道仪试用。</p>
+          <div class="spot"><span>集合：东南观星点</span><span>名额 40</span></div>
+        </article>
+        <article class="event">
+          <time datetime="2026-12-20">2026 · 12 · 20</time>
+          <h3>城市夜游 · 灯光与星轨</h3>
+          <p>在城市公园完成一次星轨长曝光，重点讲解光污染下的曝光取舍与画面平衡。</p>
+          <div class="spot"><span>集合：滨河公园</span><span>名额 30</span></div>
+        </article>
+        <article class="event">
+          <time datetime="2027-01-09">2027 · 01 · 09</time>
+          <h3>新年首场公益观测夜</h3>
+          <p>免费开放，志愿者带领辨认冬季亮星与星座，适合亲子与零基础参与者。</p>
+          <div class="spot"><span>集合：社区天文台</span><span>名额 80</span></div>
+        </article>
+        <article class="event">
+          <time datetime="2027-01-24">2027 · 01 · 24</time>
+          <h3>星空课堂 · 后期降噪专题</h3>
+          <p>线上直播加回放，使用真实素材演示堆栈、降噪与色彩统一的完整流程。</p>
+          <div class="spot"><span>形式：线上</span><span>名额 200</span></div>
+        </article>
+        <article class="event">
+          <time datetime="2027-02-14">2027 · 02 · 14</time>
+          <h3>观测小组季度复盘</h3>
+          <p>各城市小组汇报本季度星图笔记与天气窗口数据，评选优秀观测报告。</p>
+          <div class="spot"><span>形式：混合</span><span>名额 60</span></div>
+        </article>
+        <article class="event">
+          <time datetime="2027-03-07">2027 · 03 · 07</time>
+          <h3>春季银河预演 · 踩点日</h3>
+          <p>路线组带队的踩点活动，记录机位、停车与安全信息，成果计入路线档案。</p>
+          <div class="spot"><span>集合：北岭山道</span><span>名额 20</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec works" id="works" aria-labelledby="works-h2">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Works Gallery</span>
+        <h2 id="works-h2">作品广场</h2>
+        <p class="sub">来自计划成员的夜间影像选登。喜欢某件作品，可以点亮它的收藏计数。</p>
+      </div>
+      <div class="works-grid">
+        <figure class="work">
+          <img src="https://images.unsplash.com/photo-1506318137071-a8e063b4bec0?auto=format&fit=crop&w=600&q=70" alt="番茄天美丶星空成员作品：沙漠上空的银河拱桥" width="600" height="600" loading="lazy">
+          <figcaption><span>沙漠银河拱桥</span><button class="like-btn" data-count="126" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="num">126</span></button></figcaption>
+        </figure>
+        <figure class="work">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=70" alt="番茄天美丶星空成员作品：夜空中的星轨与地平线" width="600" height="600" loading="lazy">
+          <figcaption><span>四小时星轨</span><button class="like-btn" data-count="98" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="num">98</span></button></figcaption>
+        </figure>
+        <figure class="work">
+          <img src="https://images.unsplash.com/photo-1543722530-d2c3201371e7?auto=format&fit=crop&w=600&q=70" alt="番茄天美丶星空成员作品：山脊剪影与密集星空" width="600" height="600" loading="lazy">
+          <figcaption><span>山脊与星海</span><button class="like-btn" data-count="214" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="num">214</span></button></figcaption>
+        </figure>
+        <figure class="work">
+          <img src="https://images.unsplash.com/photo-1532038773061-0f7d5c6f3d3b?auto=format&fit=crop&w=600&q=70" alt="番茄天美丶星空成员作品：湖畔夜空与远处灯光" width="600" height="600" loading="lazy">
+          <figcaption><span>湖畔夜空</span><button class="like-btn" data-count="57" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="num">57</span></button></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec faq" id="faq" aria-labelledby="faq-h2">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-h2">常见问题</h2>
+        <p class="sub">关于报名、装备与活动安全，先看这里。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>参加番茄天美丶星空的活动需要自备专业器材吗？</summary>
+          <div class="ans">不需要。首次参加建议带上可手动设置的相机或手机、三脚架与保暖衣物。计划现场提供赤道仪与部分镜头的试用名额，需在报名时勾选，活动前会单独确认。</div>
+        </details>
+        <details class="faq-item">
+          <summary>完全没有天文基础可以报名吗？</summary>
+          <div class="ans">可以。星空课堂与公益观测夜面向零基础参与者，志愿者会带领辨认当季亮星与主要星座。影像共创类活动会提前发布一份十分钟的入门材料，建议出发前看完。</div>
+        </details>
+        <details class="faq-item">
+          <summary>遇到阴天或临时天气变化怎么办？</summary>
+          <div class="ans">活动前一天 18 点前会根据云量与降水概率给出确认。若取消，名额可顺延至下一场同类活动，也可以选择退回报名名额。城市夜游类活动在小雨情况下照常进行。</div>
+        </details>
+        <details class="faq-item">
+          <summary>作品如何进入年度年鉴？</summary>
+          <div class="ans">计划成员在作品广场发布的夜间影像会自动进入季度评选池，评审关注完成度、叙事与观测记录的完整性。入选作品会与创作者确认授权范围，随后收录进电子年鉴。</div>
+        </details>
+        <details class="faq-item">
+          <summary>是否支持团体或学校合作？</summary>
+          <div class="ans">支持。公益观测与星空课堂均可按团体需求定制，通常需提前三周沟通场地、人数与安全方案。合作不收取讲解费用，器材运输与场地许可由合作方协调。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="cta-band" id="join" aria-labelledby="join-h2">
+      <div>
+        <h2 id="join-h2">让下一次仰望成为作品</h2>
+        <p>订阅冬季星空季提醒，或把这份页面分享给同样喜欢夜晚的朋友。番茄天美丶星空会持续更新观测窗口与共创日程。</p>
+      </div>
+      <div class="cta-tools">
+        <button class="tool-btn" id="subscribeBtn" aria-pressed="false"><span aria-hidden="true">☆</span><span id="subLabel">订阅提醒</span></button>
+        <button class="tool-btn" id="copyBtn"><span aria-hidden="true">⧉</span>复制链接</button>
+        <button class="tool-btn" id="shareBtn"><span aria-hidden="true">↗</span>分享页面</button>
+        <button class="tool-btn" id="submitBtn"><span aria-hidden="true">✎</span>投稿入口</button>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo">
+          <span class="logo-mark" aria-hidden="true"></span>
+          <span>番茄天美丶星空<small>STAR PLAN · 2026</small></span>
+        </div>
+        <p>番茄天美丶星空是由番茄内容生态与天美工作室联合运营的夜间影像与星空文化计划，致力于让观测、创作与城市生活形成可持续的连接。</p>
+        <div class="foot-tags">
+          <span>星空计划</span><span>夜间影像</span><span>城市夜游</span><span>创作者扶持</span>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h4>计划导航</h4>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#pillars">计划板块</a></li>
+          <li><a href="#news">最新动态</a></li>
+          <li><a href="#observe">观星日程</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#join">订阅提醒</a></li>
+          <li><a href="#works">作品广场</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">团体合作</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>联系与说明</h4>
+        <ul>
+          <li>合作邮箱：hello@fanqietianmei-xingkong.example.com</li>
+          <li>活动咨询：工作日 10:00–18:00</li>
+          <li>观测提醒：活动前一日 18:00 前确认</li>
+          <li>内容授权：入选作品单独确认</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 番茄天美丶星空 · 保留所有权利</span>
+      <span>本页内容为品牌计划介绍，活动时间以最终通知为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalDesc">提交你的夜间影像或观测笔记，计划团队会在七个工作日内查看并回复。</p>
+    <form id="submitForm">
+      <input type="text" id="subName" placeholder="你的称呼" aria-label="你的称呼" required>
+      <input type="email" id="subMail" placeholder="联系邮箱" aria-label="联系邮箱" required>
+      <textarea id="subText" rows="3" placeholder="简要描述作品或笔记内容" aria-label="内容描述" required></textarea>
+      <button class="submit" type="submit">提交投稿</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('siteNav');
+  if(menuBtn&&nav){
+    menuBtn.addEventListener('click',function(){
+      var open=nav.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded',open?'true':'false');
+      menuBtn.textContent=open?'✕':'☰';
+    });
+    nav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click',function(){
+        if(window.innerWidth<=768){
+          nav.classList.remove('open');
+          menuBtn.setAttribute('aria-expanded','false');
+          menuBtn.textContent='☰';
+        }
+      });
+    });
+  }
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    if(!toast)return;
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2600);
+  }
+
+  var chips=document.querySelectorAll('.chip');
+  var items=document.querySelectorAll('.news-item');
+  var empty=document.getElementById('filterEmpty');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      var f=chip.getAttribute('data-filter');
+      var visible=0;
+      items.forEach(function(item){
+        var match=(f==='all'||item.getAttribute('data-cat')===f);
+        item.hidden=!match;
+        if(match)visible++;
+      });
+      if(empty)empty.classList.toggle('show',visible===0);
+    });
+  });
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      var base=parseInt(btn.getAttribute('data-count'),10)||0;
+      var num=btn.querySelector('.num');
+      num.textContent=liked?base+1:base;
+    });
+  });
+
+  var subBtn=document.getElementById('subscribeBtn');
+  var subLabel=document.getElementById('subLabel');
+  if(subBtn){
+    subBtn.addEventListener('click',function(){
+      var on=subBtn.getAttribute('aria-pressed')==='true';
+      subBtn.setAttribute('aria-pressed',on?'false':'true');
+      subBtn.classList.toggle('active',!on);
+      subLabel.textContent=on?'订阅提醒':'已订阅';
+      showToast(on?'已取消提醒订阅':'订阅成功，冬季星空季开始前会提醒你');
+    });
+  }
+
+  var copyBtn=document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click',function(){
+      var url=window.location.href;
+      var done=function(){showToast('页面链接已复制');};
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done,function(){fallbackCopy(url);});
+      }else{
+        fallbackCopy(url);
+      }
+    });
+  }
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.setAttribute('readonly','');
+    ta.style.position='fixed';ta.style.left='-9999px';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');showToast('页面链接已复制');}
+    catch(e){showToast('复制失败，请手动复制地址栏链接');}
+    document.body.removeChild(ta);
+  }
+
+  var shareBtn=document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click',function(){
+      var data={title:'番茄天美丶星空',text:'番茄天美丶星空 · 夜间影像与星空观测计划',url:window.location.href};
+      if(navigator.share){
+        navigator.share(data).catch(function(){});
+      }else{
+        showToast('分享链接：' + window.location.href.slice(0,42) + (window.location.href.length>42?'…':''));
+      }
+    });
+  }
+
+  var modal=document.getElementById('modal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalDesc=document.getElementById('modalDesc');
+  var submitForm=document.getElementById('submitForm');
+  var submitBtn=document.getElementById('submitBtn');
+  function openModal(title,desc){
+    if(!modal)return;
+    modalTitle.textContent=title;
+    modalDesc.textContent=desc;
+    submitForm.style.display=(title==='投稿入口')?'grid':'none';
+    modal.classList.add('open');
+    document.body.style.overflow='hidden';
+    var closeBtn=document.getElementById('modalClose');
+    if(closeBtn)closeBtn.focus();
+  }
+  function closeModal(){
+    if(!modal)return;
+    modal.classList.remove('open');
+    document.body.style.overflow='';
+  }
+  if(submitBtn){
+    submitBtn.addEventListener('click',function(){
+      openModal('投稿入口','提交你的夜间影像或观测笔记，计划团队会在七个工作日内查看并回复。');
+    });
+  }
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+  submitForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('subName').value.trim();
+    var mail=document.getElementById('subMail').value.trim();
+    if(!name||!mail){showToast('请填写称呼与联系邮箱');return;}
+    closeModal();
+    submitForm.reset();
+    showToast('投稿已提交，感谢 ' + name + '，我们会尽快查看');
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
